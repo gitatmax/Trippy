@@ -1,0 +1,8 @@
+{
+  "tool": "repo",
+  "name": "Trippy",
+  "slug": "trippy",
+  "version": "1.0.0",
+  "changelog": "Initial release. Press a key (default G) to trip every nearby player into the game's tumble state.",
+  "dll": "dist/Trippy/Trippy.dll"
+}

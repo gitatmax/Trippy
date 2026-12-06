@@ -1,0 +1,9 @@
+{
+  "name": "Trippy",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/gitatmax/Trippy",
+  "description": "Press a key (default G) to trip/tumble every nearby player, like a jump-roll body check. Only the tripper needs it installed.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100"
+  ]
+}
